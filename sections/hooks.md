@@ -65,11 +65,13 @@ for configuration files:
 - [rhysd/actionlint]: lint your GitHub Actions workflow files
 - [google/yamlfmt]: a formatter for yaml files
 - [adrienverge/yamllint]: a linter for YAML files
+- [immanuwell/dockerfile-roast]: a linter for Dockerfiles
 
 [python-jsonschema/check-jsonschema]: https://github.com/python-jsonschema/check-jsonschema
 [rhysd/actionlint]: https://github.com/rhysd/actionlint
 [google/yamlfmt]: https://github.com/google/yamlfmt
 [adrienverge/yamllint]: https://github.com/adrienverge/yamllint
+[immanuwell/dockerfile-roast]: https://github.com/immanuwell/dockerfile-roast
 
 for text / docs / prose:
 - [crate-ci/typos]: find and fix common typographical errors
