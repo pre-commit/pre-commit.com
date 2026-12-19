@@ -290,10 +290,19 @@ Repository-local hooks are useful when:
 You can configure repository-local hooks by specifying the [`repo`](#repos-repo) as the
 sentinel `local`.
 
-local hooks can use any language which supports [`additional_dependencies`](#config-additional_dependencies)
-or [`docker_image`](#docker_image) / [`fail`](#fail) / [`pygrep`](#pygrep) / [`unsupported`](#unsupported) / [`unsupported_script`](#unsupported_script).
-This enables you to install things which previously would require a trivial
-mirror repository.
+Local hooks can use languages that support
+[`additional_dependencies`](#config-additional_dependencies), such as
+[`python`](#python) and [`ruby`](#ruby). This lets you install a tool from a package
+without maintaining a mirror repository. The following languages can also be
+used for local hooks: [`docker_image`](#docker_image), [`fail`](#fail),
+[`pygrep`](#pygrep), [`unsupported`](#unsupported), and
+[`unsupported_script`](#unsupported_script).
+
+For example, use [`ruby`](#ruby) with `additional_dependencies` to install a gem
+for a local hook. In contrast, [`dotnet`](#dotnet) does not support
+`additional_dependencies`: it builds the tool from a hook repository. To run an
+existing .NET tool from a local hook, use [`unsupported`](#unsupported) and make
+the tool available before running pre-commit.
 
 A `local` hook must define [`id`](#hooks-id), [`name`](#hooks-name), [`language`](#hooks-language),
 [`entry`](#hooks-entry), and [`files`](#hooks-files) / [`types`](#hooks-types)
